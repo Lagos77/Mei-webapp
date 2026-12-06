@@ -9,14 +9,12 @@ import {
 } from "react-router";
 
 import type { Route } from "./+types/root";
+import { LanguageProvider } from "~/i18n/LanguageContext";
 import "./app.css";
 
 export function Layout({ children }: { children: React.ReactNode }) {
-  const { pathname } = useLocation();
-  const lang = pathname === "/sv" || pathname.startsWith("/sv/") ? "sv" : "es";
-
   return (
-    <html lang={lang}>
+    <html lang="es">
       <head>
         <meta charSet="utf-8" />
         <meta name="viewport" content="width=device-width, initial-scale=1" />
@@ -33,7 +31,11 @@ export function Layout({ children }: { children: React.ReactNode }) {
 }
 
 export default function App() {
-  return <Outlet />;
+  return (
+    <LanguageProvider>
+      <Outlet />
+    </LanguageProvider>
+  );
 }
 
 export function ErrorBoundary({ error }: Route.ErrorBoundaryProps) {

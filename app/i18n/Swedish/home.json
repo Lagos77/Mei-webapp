@@ -1,0 +1,72 @@
+{
+  "hero": {
+    "tagline": "Gud väntar på dig",
+    "service": "Söndagar\n11:00-13:00",
+    "watchLive": "Se live",
+    "visitUs": "Besök oss"
+  },
+  "mission": {
+    "title": "Vårt uppdrag",
+    "text": [
+      "Vi är en evangelisk församling som tror på Jesus Kristus som vår Herre och frälsare. Han är en del av treenigheten: Fadern, Sonen och den helige Ande. För cirka 2000 år sedan tog Gud mänsklig gestalt och förkunnade evangeliet för mänskligheten.",
+      "Ingen kommer till Fadern utom genom Sonen, Jesus Kristus. Evangeliet är vårt budskap och Bibeln är vår auktoritet i tro och liv.",
+      "Vårt uppdrag är därför att sprida det evangelium som vår Herre Jesus Kristus förkunnade."
+    ]
+  },
+  "meetings": {
+    "title": "Välkommen\ntill våra möten",
+    "items": [
+      { "name": "Bön", "day": "Onsdag", "time": "19:00" },
+      { "name": "Ungdom", "day": "Fredag", "time": "19:00" },
+      { "name": "Gudstjänst", "day": "Söndag", "time": "11:00" }
+    ]
+  },
+  "newHere": {
+    "title": "Ny här?",
+    "intro": "Vad roligt att du vill besöka oss. Så här går det till.",
+    "items": [
+      {
+        "title": "Vad kan du förvänta dig",
+        "text": "Så här ser en vanlig söndag ut, om inget annat anges.",
+        "list": [
+          {
+            "time": "10:30-11:00",
+            "text": "Frukost finns att köpa i församlingen."
+          },
+          { "time": "11:00-11:45", "text": "Lovsång för att ära Gud" },
+          {
+            "time": "11:45-12:00",
+            "text": "Nyheter från församlingen och välkomnande av nya besökare."
+          },
+          {
+            "time": "12:00-13:00",
+            "text": "Predikan, avslutad med lovsång för att ära Gud."
+          },
+          {
+            "time": "14:00-15:00",
+            "text": "Lunch finns att köpa i församlingen."
+          }
+        ]
+      },
+      {
+        "title": "Språk",
+        "text": "Ordet predikas på spanska tillsammans med en svensk tolk. Vi citerar och läser ur Reina Valera 1960 på spanska och Svenska Folkbibeln 98 på svenska."
+      },
+      {
+        "title": "Barn",
+        "text": "Församlingen har en egen sektion för barnfamiljer som vill lyssna på predikan, samt en separat bibelskola för barn. Var vänlig ta kontakt med församlingen för mer information om bibelskolan för barn."
+      }
+    ]
+  },
+  "beliefs": { "title": "Vår tro" },
+  "contact": {
+    "title": "Kontakt",
+    "mapTitle": "Karta över Misión Evangélica Internacional",
+    "subway": "Tunnelbana: Västertorp\n(utgång Störtloppsvägen)"
+  },
+  "social": { "title": "Våra sociala medier" },
+  "donation": {
+    "title": "Bli en givare",
+    "text": "Vi i församlingen uppskattar varje donation, stor som liten."
+  }
+}

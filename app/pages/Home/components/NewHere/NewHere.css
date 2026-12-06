@@ -1,0 +1,33 @@
+.new-here {
+  padding: 1rem 1rem;
+  background: var(--color-white);
+}
+
+.new-here-content {
+  margin: 0 auto;
+}
+
+.new-here-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(14rem, 1fr));
+  margin-top: 1rem;
+}
+
+.new-here-grid p {
+  white-space: pre-line;
+}
+
+.new-here-list {
+  margin: 0;
+  padding-left: 1.2rem;
+}
+
+.new-here-list li {
+  margin-bottom: 1rem;
+}
+
+.new-here-divider {
+  height: 2px;
+  margin: 0rem 0 1rem;
+  background: linear-gradient(to right, transparent, var(--color-sky), transparent);
+}

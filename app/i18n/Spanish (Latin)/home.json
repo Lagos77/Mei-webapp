@@ -1,0 +1,72 @@
+{
+  "hero": {
+    "tagline": "Dios te está esperando",
+    "service": "Domingos\n11:00-13:00",
+    "watchLive": "Ver en vivo",
+    "visitUs": "Visítanos"
+  },
+  "mission": {
+    "title": "Nuestra misión",
+    "text": [
+      "Somos una congregación evangélica que cree en Jesucristo como nuestro Señor y Salvador. Él es parte de la Trinidad: el Padre, el Hijo y el Espíritu Santo. Hace unos 2000 años, Dios tomó forma humana y proclamó el evangelio a la humanidad.",
+      "Nadie viene al Padre sino por el Hijo, Jesucristo. El evangelio es nuestro mensaje y la Biblia es nuestra autoridad en la fe y la vida.",
+      "Nuestra misión es, por lo tanto, difundir el evangelio que nuestro Señor Jesucristo enseñó."
+    ]
+  },
+  "meetings": {
+    "title": "Bienvenidos\na nuestras reuniones",
+    "items": [
+      { "name": "Oración", "day": "Miércoles", "time": "19:00" },
+      { "name": "Jóvenes", "day": "Viernes", "time": "19:00" },
+      { "name": "Servicio", "day": "Domingo", "time": "11:00" }
+    ]
+  },
+  "newHere": {
+    "title": "¿Eres nuevo?",
+    "intro": "Nos alegra que quieras visitarnos. Esto es lo que puedes esperar.",
+    "items": [
+      {
+        "title": "Qué esperar",
+        "text": "Así es normalmente un domingo, salvo que se indique otra cosa.",
+        "list": [
+          {
+            "time": "10:30-11:00",
+            "text": "Desayuno a la venta en la congregación."
+          },
+          { "time": "11:00-11:45", "text": "Alabanza para glorificar a Dios" },
+          {
+            "time": "11:45-12:00",
+            "text": "Anuncios de la congregación y bienvenida a los nuevos visitantes."
+          },
+          {
+            "time": "12:00-13:00",
+            "text": "Predicación y cierre con alabanza glorificando a Dios."
+          },
+          {
+            "time": "14:00-15:00",
+            "text": "Almuerzo a la venta en la congregación."
+          }
+        ]
+      },
+      {
+        "title": "Idioma",
+        "text": "La palabra se predica en español con un intérprete al sueco. Citamos y leemos de la Reina Valera 1960 en español y de la Svenska Folkbibeln 98 en sueco."
+      },
+      {
+        "title": "Niños",
+        "text": "La congregación tiene una sección para familias con niños que quieren escuchar la predicación, y una escuela bíblica separada para niños. Por favor, comuníquese con la congregación para más información sobre la escuela bíblica para niños."
+      }
+    ]
+  },
+  "beliefs": { "title": "Nuestra fe" },
+  "contact": {
+    "title": "Contacto",
+    "mapTitle": "Mapa de Misión Evangélica Internacional",
+    "subway": "Metro: Västertorp\n(salida Störtloppsvägen)"
+  },
+  "social": { "title": "Nuestras redes" },
+  "donation": {
+    "title": "Sé un donante",
+    "text": "En la congregación agradecemos cada donación, grande o pequeña."
+  }
+}

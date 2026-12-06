@@ -1,9 +1,12 @@
 import type { Route } from "./+types/home";
-import { Hero } from "../components/Hero/Hero";
-import { Meetings } from "~/components/Meetings/Meetings";
-import { Social } from "~/components/Social/Social";
-import { Beliefs } from "~/components/Beliefs/Beliefs";
-import { Contact } from "~/components/Contact/Contact";
+import { Topbar } from "~/components/Topbar/Topbar";
+import { Hero } from "../pages/Home/components/Hero/Hero";
+import { Mission } from "~/pages/Home/components/Mission/Mission";
+import { Meetings } from "~/pages/Home/components/Meetings/Meetings";
+import { Donation } from "~/pages/Home/components/Donation/Donation";
+import { Social } from "~/pages/Home/components/Social/Social";
+import { NewHere } from "~/pages/Home/components/NewHere/NewHere";
+import { Contact } from "~/pages/Home/components/Contact/Contact";
 
 export function meta({}: Route.MetaArgs) {
   const title = "Misión Evangélica Internacional";
@@ -25,10 +28,13 @@ export function meta({}: Route.MetaArgs) {
 export default function Home() {
   return (
     <>
+      <Topbar />
       <Hero />
+      <Mission />
       <Meetings />
       <Social />
-      <Beliefs />
+      <Donation />
+      <NewHere />
       <Contact />
     </>
   );

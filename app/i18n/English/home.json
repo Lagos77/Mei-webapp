@@ -1,0 +1,72 @@
+{
+  "hero": {
+    "tagline": "God is waiting for you",
+    "service": "Sundays\n11:00-13:00",
+    "watchLive": "Watch Live",
+    "visitUs": "Visit Us"
+  },
+  "mission": {
+    "title": "Our mission",
+    "text": [
+      "We are an evangelical congregation that believes in Jesus Christ as our Lord and Savior. He is part of the Trinity: the Father, the Son and the Holy Spirit. About 2,000 years ago, God took human form and proclaimed the gospel to humanity.",
+      "No one comes to the Father except through the Son, Jesus Christ. The gospel is our message, and the Bible is our authority in faith and life.",
+      "Our mission, then, is to spread the gospel that our Lord Jesus Christ taught."
+    ]
+  },
+  "meetings": {
+    "title": "Welcome\nto our meetings",
+    "items": [
+      { "name": "Prayer", "day": "Wednesday", "time": "19:00" },
+      { "name": "Youth", "day": "Friday", "time": "19:00" },
+      { "name": "Service", "day": "Sunday", "time": "11:00" }
+    ]
+  },
+  "newHere": {
+    "title": "New here?",
+    "intro": "We're glad you want to visit us. Here's what to expect.",
+    "items": [
+      {
+        "title": "What to expect",
+        "text": "This is what a normal Sunday looks like, unless otherwise stated.",
+        "list": [
+          {
+            "time": "10:30-11:00",
+            "text": "Breakfast is available for purchase at the congregation."
+          },
+          { "time": "11:00-11:45", "text": "Worship to glorify God" },
+          {
+            "time": "11:45-12:00",
+            "text": "News from the congregation and a welcome to new visitors."
+          },
+          {
+            "time": "12:00-13:00",
+            "text": "Sermon, ending with worship glorifying God."
+          },
+          {
+            "time": "14:00-15:00",
+            "text": "Lunch is available for purchase at the congregation."
+          }
+        ]
+      },
+      {
+        "title": "Language",
+        "text": "The word is preached in Spanish together with a Swedish interpreter. We quote and read from the Reina Valera 1960 in Spanish and the Svenska Folkbibeln 98 in Swedish."
+      },
+      {
+        "title": "Children",
+        "text": "The congregation has a section for families with children who want to listen to the sermon, as well as a separate Bible school for children. Please contact the congregation for more information about the children's Bible school."
+      }
+    ]
+  },
+  "beliefs": { "title": "Our faith" },
+  "contact": {
+    "title": "Contact",
+    "mapTitle": "Map of Misión Evangélica Internacional",
+    "subway": "Subway: Västertorp\n(exit Störtloppsvägen)"
+  },
+  "social": { "title": "Our socials" },
+  "donation": {
+    "title": "Become a giver",
+    "text": "We in the congregation appreciate every donation, big or small."
+  }
+}

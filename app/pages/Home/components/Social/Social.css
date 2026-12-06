@@ -1,0 +1,45 @@
+.social {
+  padding: 2rem 1rem;
+  background: var(--color-sky);
+  text-align: center;
+}
+
+.social-links {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, 7rem);
+  justify-content: center;
+  gap: 1rem;
+  margin-top: 1.5rem;
+}
+
+.social-link {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.75rem;
+  padding: 1.25rem 0.5rem;
+  border-radius: 8px;
+  background: var(--color-black);
+  color: var(--color-white);
+  text-decoration: none;
+}
+
+.social-icon {
+  display: flex;
+  font-size: 2rem;
+}
+
+.social-icon img {
+  width: 2rem;
+  height: 2rem;
+}
+
+.social-label {
+  font-size: 0.8rem;
+  font-weight: bold;
+}
+
+.social-live {
+  color: var(--color-red);
+  font-weight: bold;
+}
