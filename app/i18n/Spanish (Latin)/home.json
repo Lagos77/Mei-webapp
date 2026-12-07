@@ -6,11 +6,11 @@
     "visitUs": "Visítanos"
   },
   "mission": {
-    "title": "Nuestra misión",
+    "title": "Nuestra fe y misión",
     "text": [
-      "Somos una congregación evangélica que cree en Jesucristo como nuestro Señor y Salvador. Él es parte de la Trinidad: el Padre, el Hijo y el Espíritu Santo. Hace unos 2000 años, Dios tomó forma humana y proclamó el evangelio a la humanidad.",
-      "Nadie viene al Padre sino por el Hijo, Jesucristo. El evangelio es nuestro mensaje y la Biblia es nuestra autoridad en la fe y la vida.",
-      "Nuestra misión es, por lo tanto, difundir el evangelio que nuestro Señor Jesucristo enseñó."
+      "Somos una congregación evangélica que cree en Jesucristo como nuestro Señor y Salvador. Él es parte de la Trinidad: el Padre, el Hijo y el Espíritu Santo. Nuestro Dios tomó naturaleza humana y proclamó el evangelio a la humanidad. Murió en la cruz del Calvario por nuestros pecados y salva a quienes vienen a la fe en Él.",
+      "Seguimos la Gran Comisión y creemos que nadie viene al Padre sino por el Hijo, Jesucristo.",
+      "El evangelio es nuestro mensaje y la Biblia es nuestra autoridad en la fe y la vida."
     ]
   },
   "meetings": {
@@ -62,11 +62,14 @@
   "contact": {
     "title": "Contacto",
     "mapTitle": "Mapa de Misión Evangélica Internacional",
+    "openMap": "Abrir en Google Maps",
+    "city": "Estocolmo, Suecia",
     "subway": "Metro: Västertorp\n(salida Störtloppsvägen)"
   },
   "social": { "title": "Nuestras redes" },
   "donation": {
     "title": "Sé un donante",
-    "text": "En la congregación agradecemos cada donación, grande o pequeña."
+    "text": "En la congregación agradecemos cada donación, grande o pequeña.",
+    "hint": "Presiona el botón de Swish para enviar una donación."
   }
 }

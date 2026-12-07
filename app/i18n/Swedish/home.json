@@ -6,11 +6,11 @@
     "visitUs": "Besök oss"
   },
   "mission": {
-    "title": "Vårt uppdrag",
+    "title": "Vår tro och vårt uppdrag",
     "text": [
-      "Vi är en evangelisk församling som tror på Jesus Kristus som vår Herre och frälsare. Han är en del av treenigheten: Fadern, Sonen och den helige Ande. För cirka 2000 år sedan tog Gud mänsklig gestalt och förkunnade evangeliet för mänskligheten.",
-      "Ingen kommer till Fadern utom genom Sonen, Jesus Kristus. Evangeliet är vårt budskap och Bibeln är vår auktoritet i tro och liv.",
-      "Vårt uppdrag är därför att sprida det evangelium som vår Herre Jesus Kristus förkunnade."
+      "Vi är en evangelisk församling som tror på Jesus Kristus som vår Herre och frälsare. Han är en del av treenigheten: Fadern, Sonen och den helige Ande. Vår Gud tog mänsklig natur på sig och förkunnade evangeliet för mänskligheten. Han dog på Golgatas kors för våra synder och frälser oss som kommer till tro på Honom.",
+      "Vi följer missionsbefallningen och tror att ingen kommer till Fadern utom genom Sonen, Jesus Kristus.",
+      "Evangeliet är vårt budskap och Bibeln är vår auktoritet i tro och liv."
     ]
   },
   "meetings": {
@@ -62,11 +62,14 @@
   "contact": {
     "title": "Kontakt",
     "mapTitle": "Karta över Misión Evangélica Internacional",
+    "openMap": "Öppna i Google Maps",
+    "city": "Stockholm, Sverige",
     "subway": "Tunnelbana: Västertorp\n(utgång Störtloppsvägen)"
   },
   "social": { "title": "Våra sociala medier" },
   "donation": {
     "title": "Bli en givare",
-    "text": "Vi i församlingen uppskattar varje donation, stor som liten."
+    "text": "Vi i församlingen uppskattar varje donation, stor som liten.",
+    "hint": "Tryck på Swish-knappen för att skicka en gåva."
   }
 }

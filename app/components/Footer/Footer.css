@@ -1,0 +1,11 @@
+.footer {
+  padding: 1.5rem 1rem;
+  background: var(--color-black);
+  color: var(--color-white);
+  text-align: center;
+  font-size: 0.85rem;
+}
+
+.footer p {
+  margin: 0;
+}

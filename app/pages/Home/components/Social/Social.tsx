@@ -52,7 +52,7 @@ export function Social() {
           >
             <span className="social-icon">{icon}</span>
             <span className="social-label">{name}</span>
-            {live && <span className="social-live">LIVE!</span>}
+            {live && isLive && <span className="social-live">LIVE!</span>}
           </a>
         ))}
       </div>

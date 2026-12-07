@@ -24,35 +24,30 @@
 
 .corner {
   position: absolute;
-  width: 2rem;
-  height: 2rem;
-  border: 0 solid var(--color-blue);
+  width: 4rem;
+  height: 4rem;
 }
 
-.corner-tl {
-  top: 0;
-  left: 0;
-  border-top-width: 2px;
-  border-left-width: 2px;
+.corner path {
+  fill: none;
 }
 
-.corner-tr {
-  top: 0;
-  right: 0;
-  border-top-width: 2px;
-  border-right-width: 2px;
+.corner-tl { top: 0; left: 0; }
+.corner-tr { top: 0; right: 0; transform: scaleX(-1); }
+.corner-bl { bottom: 0; left: 0; transform: scaleY(-1); }
+.corner-br { bottom: 0; right: 0; transform: scale(-1, -1); }
+
+.braid-line {
+  stroke: var(--color-blue);
+  stroke-width: 6;
 }
 
-.corner-bl {
-  bottom: 0;
-  left: 0;
-  border-bottom-width: 2px;
-  border-left-width: 2px;
+.braid-core {
+  stroke: var(--color-white);
+  stroke-width: 2;
 }
 
-.corner-br {
-  bottom: 0;
-  right: 0;
-  border-bottom-width: 2px;
-  border-right-width: 2px;
+.braid-gap {
+  stroke: var(--color-white);
+  stroke-width: 11;
 }

@@ -30,7 +30,12 @@
 }
 
 .donation-swish {
+  display: none;
   font-size: 1.2rem;
+}
+
+.donation-hint {
+  margin-top: 2rem;
 }
 
 .donation-qr {
@@ -50,5 +55,13 @@
 
   .donation-qr {
     display: block;
+  }
+
+  .donation-swish {
+    display: block;
+  }
+
+  .donation-hint {
+    display: none;
   }
 }

@@ -6,11 +6,11 @@
     "visitUs": "Visit Us"
   },
   "mission": {
-    "title": "Our mission",
+    "title": "Our faith and mission",
     "text": [
-      "We are an evangelical congregation that believes in Jesus Christ as our Lord and Savior. He is part of the Trinity: the Father, the Son and the Holy Spirit. About 2,000 years ago, God took human form and proclaimed the gospel to humanity.",
-      "No one comes to the Father except through the Son, Jesus Christ. The gospel is our message, and the Bible is our authority in faith and life.",
-      "Our mission, then, is to spread the gospel that our Lord Jesus Christ taught."
+      "We are an evangelical congregation that believes in Jesus Christ as our Lord and Savior. He is part of the Trinity: the Father, the Son and the Holy Spirit. Our God took on human nature and proclaimed the gospel to humanity. He died on the cross at Golgotha for our sins and saves those who come to faith in Him.",
+      "We follow the Great Commission and believe that no one comes to the Father except through the Son, Jesus Christ.",
+      "The gospel is our message and the Bible is our authority in faith and life."
     ]
   },
   "meetings": {
@@ -62,11 +62,14 @@
   "contact": {
     "title": "Contact",
     "mapTitle": "Map of Misión Evangélica Internacional",
+    "openMap": "Open in Google Maps",
+    "city": "Stockholm, Sweden",
     "subway": "Subway: Västertorp\n(exit Störtloppsvägen)"
   },
   "social": { "title": "Our socials" },
   "donation": {
     "title": "Become a giver",
-    "text": "We in the congregation appreciate every donation, big or small."
+    "text": "We in the congregation appreciate every donation, big or small.",
+    "hint": "Press the Swish button to send a gift."
   }
 }

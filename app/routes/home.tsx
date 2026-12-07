@@ -7,6 +7,7 @@ import { Donation } from "~/pages/Home/components/Donation/Donation";
 import { Social } from "~/pages/Home/components/Social/Social";
 import { NewHere } from "~/pages/Home/components/NewHere/NewHere";
 import { Contact } from "~/pages/Home/components/Contact/Contact";
+import { Footer } from "~/components/Footer/Footer";
 
 export function meta({}: Route.MetaArgs) {
   const title = "Misión Evangélica Internacional";
@@ -36,6 +37,7 @@ export default function Home() {
       <Donation />
       <NewHere />
       <Contact />
+      <Footer />
     </>
   );
 }
