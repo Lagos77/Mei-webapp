@@ -49,7 +49,7 @@ export function Donation() {
         <h2>{t.home.donation.title}</h2>
         <p>{t.home.donation.text}</p>
 
-        <a className="donation-button" href={swishLink}>
+        <a className="donation-button" href={swishLink} onClick={openSwish}>
           <img src="/swish.png" alt="Swish" />
         </a>
 
