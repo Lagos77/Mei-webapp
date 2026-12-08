@@ -8,7 +8,6 @@ export function Contact() {
     <section id="contacto" className="contact">
       <div className="contact-content">
         <div className="contact-info">
-          <h2>{t.home.contact.title}</h2>
           <p>Störtloppsvägen 12</p>
           <p>129 47 Hägersten</p>
           <p>{t.home.contact.city}</p>
@@ -26,6 +25,10 @@ export function Contact() {
               {t.home.contact.openMap}
             </a>
           </p>
+        </div>
+
+        <div className="contact-main">
+          <h2>{t.home.contact.title}</h2>
           <p>
             <a href="mailto:meisweden@yahoo.com">meisweden@yahoo.com</a>
           </p>

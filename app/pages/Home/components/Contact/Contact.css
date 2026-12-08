@@ -4,63 +4,81 @@
   color: var(--color-white);
 }
 
+.contact a {
+  color: inherit;
+}
+
 .contact-content {
   display: flex;
-  flex-wrap: wrap;
   gap: 2rem;
   max-width: 900px;
   margin: 0 auto;
 }
 
-.contact-info {
-  flex: 1 1 280px;
+.contact-info,
+.contact-main {
+  flex: 1;
 }
 
-.contact-info a {
-  color: var(--color-white);
+.contact-main {
+  text-align: right;
 }
 
-.contact-map {
-  flex: 1 1 280px;
-  width: 100%;
-  min-height: 260px;
-  border: 0;
+.contact-main h2,
+.contact-info p:first-child {
+  margin-top: 0;
 }
 
 .contact-subway {
+  --icon-size: 1.5rem;
   display: flex;
   align-items: center;
   gap: 0.5rem;
   white-space: pre-line;
 }
 
+.contact-subway img {
+  height: var(--icon-size);
+  width: auto;
+}
+
 .contact-subway-line {
   width: 4px;
-  height: 1.5rem;
+  height: var(--icon-size);
   border-radius: 2px;
   background: var(--color-red);
 }
 
-.contact-subway img {
-  height: 1.5rem;
-  width: auto;
-}
-
 @media (max-width: 600px) {
   .contact {
-    padding: 1rem 1rem;
-  }
-
-  .contact-info {
-    flex: 0;
+    padding: 1rem;
   }
 
   .contact-content {
     flex-direction: column;
+    gap: 0;
   }
 
-  .contact-map {
-    flex: 1;
-    min-height: 220px;
+  .contact-info {
+    flex: none;
+  }
+
+  .contact-info p:first-child {
+    margin-top: 1em;
+  }
+
+  .contact-main {
+    display: contents;
+    text-align: left;
+  }
+
+  .contact-main h2 {
+    order: -1;
+    margin: 0.83em 0 0;
+  }
+
+  .contact-main p {
+    order: 1;
+    margin: 0 0 1em;
   }
 }

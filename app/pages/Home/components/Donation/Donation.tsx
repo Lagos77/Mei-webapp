@@ -3,6 +3,7 @@ import type { MouseEvent } from "react";
 import "./Donation.css";
 
 const SWISH_NUMBER = "1230985580";
+const SWISH_DISPLAY = "123 098 55 80";
 
 const APP_STORE_URL =
   "https://apps.apple.com/se/app/swish-payments/id563204724";
@@ -55,7 +56,7 @@ export function Donation() {
         <img className="donation-qr" src="/swish-qr.svg" alt="Swish QR" />
 
         <p className="donation-swish">
-          <strong>{SWISH_NUMBER}</strong>
+          <strong>{SWISH_DISPLAY}</strong>
         </p>
         <p className="donation-hint">{t.home.donation.hint}</p>
       </div>

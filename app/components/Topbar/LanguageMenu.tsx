@@ -1,6 +1,5 @@
-import { useState } from "react";
-import { FaLanguage } from "react-icons/fa6";
 import { LANGS, useLanguage, type Lang } from "~/i18n/LanguageContext";
+import { Dropdown } from "../Dropdown/Dropdown";
 import "./LanguageMenu.css";
 
 const names: Record<Lang, string> = {
@@ -9,13 +8,18 @@ const names: Record<Lang, string> = {
   en: "English",
 };
 
-export function LanguageMenu() {
-  const [open, setOpen] = useState(false);
+type Props = {
+  open: boolean;
+  onToggle: () => void;
+  onClose: () => void;
+};
+
+export function LanguageMenu({ open, onToggle, onClose }: Props) {
   const { lang, setLang } = useLanguage();
 
   function choose(next: Lang) {
     setLang(next);
-    setOpen(false);
+    onClose();
   }
 
   return (
@@ -24,26 +28,24 @@ export function LanguageMenu() {
         type="button"
         className="language-toggle"
         aria-expanded={open}
-        onClick={() => setOpen(!open)}
+        onClick={onToggle}
       >
         {names[lang]}
       </button>
 
-      {open && (
-        <ul className="language-list">
-          {LANGS.map((l) => (
-            <li key={l}>
-              <button
-                type="button"
-                className={l === lang ? "active" : ""}
-                onClick={() => choose(l)}
-              >
-                {names[l]}
-              </button>
-            </li>
-          ))}
-        </ul>
-      )}
+      <Dropdown as="ul" open={open} className="language-list">
+        {LANGS.map((l) => (
+          <li key={l}>
+            <button
+              type="button"
+              className={l === lang ? "active" : ""}
+              onClick={() => choose(l)}
+            >
+              {names[l]}
+            </button>
+          </li>
+        ))}
+      </Dropdown>
     </div>
   );
 }

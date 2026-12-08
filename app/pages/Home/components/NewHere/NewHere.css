@@ -1,5 +1,5 @@
 .new-here {
-  padding: 1rem 1rem;
+  padding: 1rem 4rem;
   background: var(--color-white);
 }
 
@@ -7,9 +7,17 @@
   margin: 0 auto;
 }
 
+.new-here-content h2,
+.new-here-content > p,
+.new-here-grid h3 {
+  text-align: center;
+}
+
+
 .new-here-grid {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(14rem, 1fr));
+  gap: 2rem;
   margin-top: 1rem;
 }
 
@@ -30,4 +38,14 @@
   height: 2px;
   margin: 0rem 0 1rem;
   background: linear-gradient(to right, transparent, var(--color-sky), transparent);
+}
+
+@media (max-width: 600px) {
+  .new-here {
+    padding: 1rem 1rem;
+  }
+
+  .new-here-grid {
+    gap: 0;
+  }
 }

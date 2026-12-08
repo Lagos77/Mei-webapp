@@ -11,7 +11,7 @@
 
 .meetings-grid {
   display: grid;
-  grid-template-columns: repeat(3, 11rem);
+  grid-template-columns: repeat(3, 26rem);
   justify-content: center;
   gap: 3rem;
 }
@@ -19,9 +19,17 @@
 .meeting-card {
   position: relative;
   overflow: hidden;
-  padding: 2rem 1rem;
+  padding: 4rem 1.5rem;
   border-radius: 8px;
   color: var(--color-white);
+}
+
+.meeting-card h3 {
+  font-size: 1.6rem;
+}
+
+.meeting-card p {
+  font-size: 1.2rem;
 }
 
 .meeting-image {
